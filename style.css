@@ -1,0 +1,155 @@
+body{
+    margin: 0;
+}
+/*header*/
+#Masthead nav{
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 30px;
+}
+.logo{
+    margin-right: 150px;
+}
+
+#Masthead ul{
+    display:flex;
+    gap:25px;
+    list-style-type: none;
+    margin-right: 20px;
+}
+#Masthead a{
+    text-decoration: none;
+    color: black;
+    font-weight: 500;
+    
+}
+.nav-buttons{
+    display: flex;
+    gap:5px;
+}
+.btn{
+    padding:6px 12px;
+    border-radius: 5px;
+    font-weight: 500;
+    cursor: pointer;
+}
+.donateBtn{
+    background-color: #333;
+    color:white;
+}
+.contactBtn{
+    background-color: white;
+    color: black;
+}
+
+/*main #splash*/
+
+#splash{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 60vh;
+    background-image:linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("images/hands.jpg");
+    background-size:cover;
+    background-position: 45% 70%;
+    background-repeat: no-repeat;
+
+}
+#splash h1{
+    color:white;
+}
+/*text after splash*/
+.text p{
+    justify-content: center;
+    font-size: 1.5rem;
+    width: 50vw;
+    margin: 3rem auto;
+    color:#0C1618;
+}
+.hashtag{
+    font-weight: 700;
+}
+
+/*splash 2-The Canopy Project*/
+#splash2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 40vh;
+    background-image:linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url("images/canopy.jpg") ;
+    background-size:cover;
+    background-position: 45% 70%;
+    background-repeat: no-repeat;
+}
+#splash2 h1{
+    color:white;
+}
+.highlight, .video, .help h2 {
+    font-size: 2rem;
+    justify-content: center;
+    text-align: center;  
+    margin: 2rem auto;
+    color:#0C1618;
+}
+
+/* images*/
+.image-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    margin: 2rem auto;
+}
+.image-box{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+
+}
+.image-box h3{
+    font-size: 1.2rem;
+    color:#0C1618;
+}
+
+/* splash3-Regeenerative Agriculture*/
+#splash3{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 40vh;
+    background-image:linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3)), url("images/onion.jpg") ;
+    background-size:cover;
+    background-position: 45% 70%;
+    background-repeat: no-repeat;
+}
+#splash3 h1{
+    color:white;
+}
+
+.video-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin:3rem auto;
+    
+}
+iframe {
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+}
+#splash4{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 40vh;
+    background-image:linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3)), url("images/plastic.jpg") ;
+    background-size:cover;
+    background-position: 45% 60%;
+    background-repeat: no-repeat;
+}
+#splash4 h1{
+    color:white;
+}
