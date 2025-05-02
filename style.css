@@ -211,8 +211,8 @@ body{
     
 }
 
-.highlight, .video, .help h2 {
-    font-size: 1.3rem;
+.highlight, .video, .help, h2 {
+    font-size: 1.5rem;
     justify-content: center;
     text-align: center;  
     margin: 2rem auto;
@@ -284,7 +284,7 @@ iframe {
     border: 2px solid #FF7450;
     border-radius: 6px;
     padding: 0.5rem;
-    background-color: #f9f9f9;     /* Optional: visual clarity */
+    background-color: #f9f9f9;     
     margin-bottom: 1rem;
 }
 
@@ -301,5 +301,38 @@ iframe {
     flex-direction: column;
     justify-content: center;
     align-items: center;
+}
+
+/*Squares about help*/
+.grid{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap:15px
+}
+.squareSection {
+    display: flex;
+    justify-content:center;
+    padding: 15px;
+    gap: 10px; 
+    max-width: 60vw;
+    margin: 0 auto;
+}
+.square{
+    background-color:#473F34 ;
+    color:white;
+    padding: 40px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+    flex:1;
+}
+.square h3{
+    font-size: 1.5rem;
+}
+.square:hover {
+    background-color: #5C5244; 
+    transform: scale(1.05);   
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2); 
+    transition: all 0.3s ease; 
 }
 
