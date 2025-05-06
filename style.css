@@ -36,6 +36,11 @@ body{
     gap:5px;
     margin:0;
 }
+.button{
+    display:none;
+    margin: 0 auto;
+    cursor: pointer;
+}
 
 
 /*main #splash*/
@@ -415,4 +420,190 @@ iframe {
 .paragraph h3{
     font-size: 1.3rem;
 }
+@media screen and (max-width: 768px)
+ {
+    /*Events Page*/
+    #Masthead nav{
+        flex-direction: column;
+        align-items: center;
+        justify-content: flex-start;
+        gap: 10px; 
+        padding: 20px;
+       
+    }
+    #Masthead ul{
+        flex-direction: column;
+        align-items: center;
+        align-items: flex-start; 
+        gap: 15px;
+        padding: 7px;
+        margin: 0;
+    }
+    .button{
+        display:block;
+    }
+    nav ul{
+        overflow:hidden;
+        max-height: 0;
+    }
+    nav ul.show{
+        max-height: 60rem;
+    }
+    .card-section {
+        flex-direction: column; 
+        align-items: center; 
+    }
+    .card {
+        width: 40vw; 
 
+    }
+    .card.selected {
+        margin-top:0;
+        z-index: 0;
+        position: static;
+    }
+    .card h3{
+        font-size: 1.1rem;
+        font-weight: 700;
+    }
+    .card p{
+        font-size: 1rem;;
+        padding-top:5px;
+    }
+    .splash-content {
+        width: 90vw;
+    }
+    .left-text, .right-text {
+        width:30vw;
+        font-size: 1rem;
+    }
+    .goalsSection {
+        max-width: 90vw;
+        flex-direction: column;
+        align-items: center;
+    }
+    .goalsIntro {
+        width:60vw;
+        padding:0;
+        border-right:0;
+        border-bottom: 1.5px solid #A4B494;
+    }
+    .goalsIntro h3 {
+        font-size: 1.6rem;
+    }
+    .goalsIntro p {
+        font-size: 1rem; 
+    }
+    
+    .goalItem h3 {
+        font-size: 1.3rem;
+        margin: 5px 0;
+    }
+    
+    .goalItem p {
+        font-size: 1rem;
+        width:50vw;
+    }
+    .goalsGrid{
+        justify-content: center;
+        align-items: center;
+    }
+    .firstItems, .secondItems{
+        flex-direction: column;
+        align-items: center;
+    
+    }
+    .text1 p{
+        font-size: 1rem;
+        font-weight:600;
+        width: 75vw;
+    }
+    .text p{
+        font-size: 1rem;
+        width: 60vw; 
+    }
+    
+    .highlight, .video, .help,.mission, h2 {
+        font-size: 1.2rem;
+    }
+    
+    /* images*/
+    .image-container{
+        flex-direction: column;
+        margin: 1rem auto;
+    }
+    .video-container{
+        width:70vw; 
+    }
+    .image{
+        width: 65vw; 
+        height: auto; /
+    }
+    .squareSection {
+        flex-direction: column;
+        max-width: 40vw;
+    }
+    .square{
+        padding: 30px;
+    }
+    .square h3{
+        font-size: 1rem;
+    }
+    .grid{
+        gap:0px;
+    }
+
+    /*About us*/
+    .flexbox {
+        flex-direction: column; 
+        align-items: center; 
+        width: 90vw; 
+    }
+    .flexbox.reverse {
+        flex-direction: column; 
+    }
+    .flexbox img {
+        width: 80vw; 
+        height: auto;
+    }
+    .flexbox.reverse img {
+        width: 80vw; 
+        height: auto; 
+    }
+    
+    .paragraph {
+        width: 80vw; 
+    }
+    .paragraph h2 {
+        font-size: 1.4rem; 
+    }
+    .paragraph h3 {
+        font-size: 1.2rem; 
+        text-align: center;;
+    }
+    .paragraph p {
+        font-size: 1rem; 
+    }
+    .photo {
+        width: 80vw; 
+    }
+    .power{
+        width:85vw;
+        height:35vw;
+    }
+    .mission p{
+        width: 80vw;
+
+    }
+    .beginning h1 {
+        font-size: 1.6rem;
+        text-align: center;
+    }
+    .beginning p {
+        width: 70vw;
+        font-size:1.1rem;
+    }
+    .timeline h1{
+        font-size: 1.6rem;
+    }
+ }
