@@ -1,3 +1,44 @@
+/* fonts */
+/* Verdigris */
+@font-face {
+    font-family: Verdigris;
+    src: url(fonts/verdigris/VerdigrisMVB-OSF-Regular.otf);
+}
+
+/* Sole Sans */
+@font-face {
+    font-family: SoleSans-SemiBold;
+    src: url(fonts/sole-sans/SoleSans-SemiBold.ttf);
+}
+@font-face {
+    font-family: SoleSans-Regular;
+    src: url(fonts/sole-sans/SoleSans-Regular.ttf);
+}
+@font-face {
+    font-family: SoleSans-Medium;
+    src: url(fonts/sole-sans/SoleSans-Medium.ttf);
+}
+
+/* General Sans */
+@font-face {
+    font-family: GeneralSans-Medium;
+    src: url(fonts/general-sans/GeneralSans-Medium.otf);
+}
+@font-face {
+    font-family: GeneralSans-SemiBoldItalic;
+    src: url(fonts/general-sans/GeneralSans-SemiboldItalic.otf);
+}
+
+/* Manrope */
+@font-face {
+    font-family: Manrope-Regular;
+    src: url(fonts/Manrope/Manrope-Regular.ttf);
+}
+@font-face {
+    font-family: Manrope-ExtraBold;
+    src: url(fonts/Manrope/Manrope-ExtraBold.ttf);
+}
+
 /*Polina*/
 body{
     margin: 0;
