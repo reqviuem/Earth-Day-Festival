@@ -607,3 +607,231 @@ iframe {
         font-size: 1.6rem;
     }
  }
+
+/*Viacheslav*/
+.take_action_body{
+    background-color:#FFFFFF;
+}
+.take_action_gallery h1{
+    font-size: 4rem;
+    padding: 0;
+    margin: 1.5rem 0 0 0;
+}
+.take_action_gallery{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color:#F5F5F5;
+    padding: 1.5rem 1.5rem 3.5rem 1.5rem; /* top right bottom left */
+}
+.make_difference{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 2rem;
+
+}
+.make_difference p{
+    padding: 1rem;
+    font-style:italic;
+    font-weight: 600;
+    margin: 0;
+}
+
+.images{
+    text-align: center;
+}
+
+.images img{
+    padding: 0.3rem;
+}
+
+.your_effort_metter{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 2rem;
+    padding: 2.5rem;
+
+}
+.your_effort_metter h2{
+    font-size: 2.25rem;
+}
+.your_effort_metter p{
+    font-size: 2rem;
+    font-weight: 500;
+    text-align: center;
+}
+.eco_world{
+    margin: 1.5rem 0 0 0;  /* top right bottom left */
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+
+.eco_world h2{
+    margin: 0 1.5rem 0 1rem;  /* top right bottom left */
+}
+/* Image + Text block */
+.container{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    padding: 0.5rem;
+}
+
+/* Reverse version */
+.container.reverse{
+    flex-direction: row-reverse;
+}
+
+/*Text block*/
+.action_block{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 620px;
+    height: 400px;
+    background-color: #2A4D3B;
+    border-radius: 16px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+
+.action_block:hover{
+    transform: scale(1.02);
+    box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.action_text{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: end;
+}
+
+.action_text button{
+    padding: 14px 32px; /* top/bottom, left/right */
+    border-radius: 16px;
+    margin: 0 2rem 0 0;  /* top right bottom left */
+    background-color: #FF7450;
+    color: #FFECE6;
+    font-weight: 600;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+.action_text button:hover{
+    background-color: #e56341;
+}
+
+.action_block p{
+   color: #FFFFFF;
+   font-weight: 600;
+}
+
+.action_block h3{
+    color: #F5F5F5;
+    font-weight: 600;
+ }
+
+footer{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #0C1618;
+    color: #FFFFFF;
+    padding: 1rem;
+}
+/* Fox icon + lists with info */
+.aditional_information{
+    display: flex;
+    flex-direction: row;
+    gap: 22rem;
+    padding: 2rem;
+}
+
+/* Lists aligment */
+.container_of_lists{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+}
+
+/* h4 + list aligment */
+.footer_container{
+    display: flex;
+    flex-direction: column;
+}
+
+
+.footer_container h4{
+   margin-top: 1rem;
+   margin-bottom: 0;
+   margin-left: 2.5rem;
+   margin-right: 0;
+   font-size:1.5rem;
+
+}
+
+.footer_container ul li{
+    list-style-type: none;
+    text-align: start;
+    margin-bottom: 0.5rem;
+    margin-right:1.6rem ;
+}
+
+.footer_container ul li a{
+    text-decoration: none;
+    font-size: 1.5rem;
+    color: #FFFFFF;
+}
+/* Better earth text with decorations */
+.better_earth{
+    margin-top: 1rem;
+    margin-bottom: 0;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+
+}
+.better_earth p{
+    margin: 0.5rem;
+    font-weight: 600;
+    font-style: italic;
+    font-size: 2rem;
+}
+.butterfly {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 0;
+}
+/* Big logo with decorations at the bottom of the footer */
+.footer_logo{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: start;
+}
+.footer_logo p{
+    font-size: 12.5rem;
+    margin: 0;
+    margin-top: 0;
+}
+
+
+
+
+
