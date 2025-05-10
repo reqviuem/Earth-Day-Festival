@@ -1024,11 +1024,11 @@ footer{
 .theme-name h2 {
     font-family: Manrope-ExtraLight, Helvetica, sans-serif;
     font-size: 48px;
-    margin: 40px 0 40px 0;
     color: #5f8754;
     line-height: 48px;
-    text-align: left;
     letter-spacing: 1px;
+    text-align: left;
+    margin: 40px 0 40px 0;
 }
 
 .theme-text {
@@ -1046,4 +1046,83 @@ footer{
     font-family: SoleSans-SemiBold, Helvetica, sans-serif;
 }
 
+.collective-action {
+    background-color: #4D7642;
+    padding: 35px 150px;
+}
 
+.collective-action-name {
+    text-align: center;
+}
+
+.collective-action h2 {
+    font-family: Manrope-ExtraLight, Helvetica, sans-serif;
+    font-size: 48px;
+    letter-spacing: 1px;
+    line-height: 48px;
+    color: #F3ECD9;
+    margin-bottom: 32px;
+}
+
+.collective-action-join-us {
+    background-color: #91B089;
+    color: #0C1618;
+    padding: 35px 0;
+    text-align: center;
+}
+
+.collective-action-join-us p {
+    font-family: GeneralSans-Medium, Helvetica, sans-serif;
+    max-width: 900px;
+    margin: 0 auto 20px;
+    font-size: 24px;
+    line-height: 30px;
+    padding-bottom: 20px;
+}
+
+.collective-action-join-us span {
+    color: #473F34;
+}
+
+.collective-action-join-us a {
+    background-color: #473F34;
+    color: #F3ECD9;
+    padding: 10px 50px;
+    border-radius: 10px;
+    font-size: 24px;
+    cursor: pointer;
+    text-decoration: none;
+    transition: background-color .1s;
+}
+
+.collective-action-join-us a:hover {
+    background-color: #645c50;
+}
+
+.collective-action .gallery {
+    margin-top: 35px;
+    margin-bottom: 35px;
+    height: 450px;
+    margin-inline: auto;
+    display: flex;
+    justify-content: center;
+    gap: 24px;
+}
+
+.gallery-pannel {
+    flex: 1;
+    border-radius: 15px;
+    overflow: hidden;
+    cursor: pointer;
+    transition: flex 0.5s ease-in-out;
+}
+
+.gallery-pannel:hover {
+    flex: 2.5;
+}
+
+.gallery-pannel img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
