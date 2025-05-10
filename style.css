@@ -43,6 +43,7 @@
 body{
     margin: 0;
     line-height: 1.5;
+    font-family: SoleSans-Regular;
 }
 
 /*== PROJECTS PAGE ==*/
@@ -55,18 +56,20 @@ body{
     gap: 270px;
 }
 .logo{
-    font-size: 2rem;
+    font-size: 1.8rem;
     margin:0;   
+    font-family: Verdigris;
 }
 #Masthead ul{
     display:flex;
-    gap:25px;
+    gap:20px;
     list-style-type: none;  
 }
 #Masthead a{
     text-decoration: none;
-    color: black;
-    font-weight: 500;    
+    color: black;  
+    font-family: GeneralSans-Medium; 
+    font-size: 0.9rem;
 }
 .nav-images{
     display: flex;
@@ -102,6 +105,7 @@ body{
     color:white;
     width:25vw;
     font-size: 1.3rem;
+    font-family: SoleSans-Regular;
 }
 
 /*-- CARD SECTION --*/
@@ -133,6 +137,7 @@ body{
     color:white;
     text-align: center;
     font-weight: 900;
+    font-family: SoleSans-SemiBold;
 }
 .card p{
     color:white;
@@ -157,6 +162,8 @@ body{
     font-size: 2.5rem;
     margin-bottom: 20px;
     color:#0C1618;
+    font-family: SoleSans-SemiBold;
+    text-transform: uppercase;
 }
 .goalsIntro p {
     font-size: 1.2rem;
@@ -179,6 +186,8 @@ body{
     font-size: 2rem;
     margin: 5px 0;
     color: #0C1618;
+    font-family: SoleSans-SemiBold;
+    text-transform: uppercase;
 }  
 .goalItem p {
     font-size: 1rem;
@@ -201,7 +210,8 @@ body{
 }
 
 .hashtag{
-    color:#FF7450;  
+    color:#FF7450; 
+    font-family: GeneralSans-Medium; 
 }
 
 /*-- SPLASH 2: CANOPY PROJECT --*/
@@ -217,6 +227,7 @@ body{
 }
 #splash2 h1{
     color:white;
+    font-family: Manrope-Regular;
 }
 .text p{
     justify-content: center;
@@ -235,6 +246,7 @@ body{
 }
 
 .highlight, .video, .help,.mission, h2 {
+    font-family: Manrope-Regular;
     font-size: 1.5rem;
     justify-content: center;
     text-align: center;  
@@ -275,6 +287,7 @@ body{
 }
 #splash3 h1{
     color:white;
+    font-family: Manrope-Regular;
 }
 /*-- VIDEO SECTION --*/
 .video-container{
@@ -301,6 +314,7 @@ iframe {
 }
 #splash4 h1{
     color:white;
+    font-family: Manrope-Regular;
 }
 .keyElements {
     display: inline-block;         
@@ -349,6 +363,7 @@ iframe {
 }
 .square h3{
     font-size: 1.5rem;
+
 }
 .square:hover {
     background-color: #5C5244; 
@@ -374,6 +389,7 @@ iframe {
     color:white;
     font-size: 2.5rem;
     text-align: center;
+    font-family: Manrope-Regular;
 }
 .mission p{
     font-size: 1.2rem;
@@ -410,6 +426,7 @@ iframe {
 }
 .beginning h1{
     font-size: 2.7rem;
+    font-family: Verdigris;
 }
 
 /*-- TIMELINE SECTION --*/
@@ -441,12 +458,14 @@ iframe {
 }
 .paragraph h2{
     font-size: 2rem;
+    font-family: Manrope-ExtraBold;
 }
 .paragraph p{
     font-size: 1.2rem;
 }
 .paragraph h3{
     font-size: 1.3rem;
+    font-family: Manrope-Regular;
 }
 @media screen and (max-width: 768px)
  {
