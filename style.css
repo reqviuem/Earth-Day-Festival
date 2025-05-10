@@ -879,8 +879,11 @@ footer{
 }
 
 /* Anton */
-/* Hero section*/
+.hero-body {
+    background-color: #F3ECD9;
+}
 
+/* Hero section*/
 /* header */
 .hero header {
     display: flex;
@@ -969,6 +972,7 @@ footer{
     font-size: 72px;
     line-height: 93.6px;
     margin-bottom: 10px;
+    letter-spacing: 1px;
 }
         
 .hero h1 span {
@@ -987,8 +991,59 @@ footer{
     font-family: SoleSans-Book, Helvetica, sans-serif;
     text-decoration: none;
     margin-top: 10px;
+    transition: background-color .1s;
 }
 
+.hero .action-btn:hover {
+    background-color: #5f8754;
+}
 
+/* Theme section */
+.theme-section {
+    padding: 30px 150px;
+}
+
+.theme-content {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+}
+
+.theme-image {
+    margin-right: 95px;
+}
+
+.theme-image img {
+    border-radius: 20px;
+}
+
+.theme-name {
+    max-width: 400px;
+}
+
+.theme-name h2 {
+    font-family: Manrope-ExtraLight, Helvetica, sans-serif;
+    font-size: 48px;
+    margin: 40px 0 40px 0;
+    color: #5f8754;
+    line-height: 48px;
+    text-align: left;
+    letter-spacing: 1px;
+}
+
+.theme-text {
+    font-family: SoleSans-Book, Helvetica, sans-serif;
+    font-size: 20px;
+    margin-bottom: 75px;
+    margin-top: 5px;
+}
+
+.theme-text p {
+    margin: 0px;
+}
+
+.theme-text span {
+    font-family: SoleSans-SemiBold, Helvetica, sans-serif;
+}
 
 
