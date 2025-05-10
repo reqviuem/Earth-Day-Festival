@@ -18,6 +18,10 @@
     font-family: SoleSans-Medium;
     src: url(fonts/sole-sans/SoleSans-Medium.ttf);
 }
+@font-face {
+    font-family: SoleSans-Book;
+    src: url(fonts/sole-sans/SoleSans-Book.ttf);
+}
 
 /* General Sans */
 @font-face {
@@ -30,6 +34,10 @@
 }
 
 /* Manrope */
+@font-face {
+    font-family: Manrope-ExtraLight;
+    src: url(fonts/Manrope/Manrope-ExtraLight.ttf);
+}
 @font-face {
     font-family: Manrope-Regular;
     src: url(fonts/Manrope/Manrope-Regular.ttf);
@@ -870,6 +878,116 @@ footer{
     margin-top: 0;
 }
 
+/* Anton */
+/* Hero section*/
+
+/* header */
+.hero header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px 20px 40px;
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 10;
+}
+
+.hero header .logo {
+    font-family: Verdigris, Helvetica, sans-serif;
+    font-size: 32px;
+    color: #0C1618;
+    text-decoration: none;
+    width: 150px;
+}
+
+.hero header nav ul {
+    display: flex;
+    list-style: none;
+}
+
+.hero header nav ul li {    
+    margin-left: 10px;
+    margin-right: 10px;
+}
+
+.hero header nav ul li a {
+    font-family: SoleSans-Regular, Helvetica, sans-serif;
+    text-decoration: none;
+    color: #0C1618;
+    font-size: 16px;
+}
+
+.hero header .header-icons {
+    display: flex;
+    align-items: center;
+    justify-content: right; 
+    padding-right: 20px;
+    width: 150px;
+}
+
+.hero header .header-icons img {
+    margin-left: 10px;
+    color: #0C1618;
+}
+
+/* Hero-content */
+.hero {
+    position: relative;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    padding: 0 50px;
+    background-image: url('images/Home-Page/hero-bg.png');
+    background-size: cover;
+    background-position: center;
+}
+
+.hero::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.1); 
+    z-index: 1;
+}
+  
+.hero-content, .hero-header {
+    position: relative;
+    z-index: 2;
+}
+        
+.hero-content {
+    font-family: Manrope-ExtraLight, Helvetica, sans-serif;
+    text-align: right;
+    max-width: 600px;
+    padding-right: 40px;
+}
+        
+.hero h1 {
+    font-size: 72px;
+    line-height: 93.6px;
+    margin-bottom: 10px;
+}
+        
+.hero h1 span {
+    font-family: Manrope-ExtraBold, Helvetica, sans-serif;
+}
+        
+.hero .action-btn {
+    background-color: #4D7642;
+    color: #F8F9FA;
+    padding: 10px 60px;
+    border: none;
+    border-radius: 10px;
+    font-size: 26px;
+    cursor: pointer;
+    display: inline-block;
+    font-family: SoleSans-Book, Helvetica, sans-serif;
+    text-decoration: none;
+    margin-top: 10px;
+}
 
 
 
