@@ -475,185 +475,6 @@ iframe {
     font-size: 1.3rem;
     font-family: Manrope-Regular;
 }
-@media screen and (max-width: 768px)
- {
-    /*-- HEADER --*/
-    #Masthead nav{
-        flex-direction: column;
-        align-items: center;
-        justify-content: flex-start;
-        gap: 10px; 
-        padding: 20px;
-       
-    }
-    #Masthead ul{
-        flex-direction: column;
-        align-items: center;
-        align-items: flex-start; 
-        gap: 15px;
-        padding: 7px;
-        margin: 0;
-    }
-    .button{
-        display:block;
-    }
-    nav ul{
-        overflow:hidden;
-        max-height: 0;
-    }
-    nav ul.show{
-        max-height: 60rem;
-    }
-    /*-- PROJECTS PAGE --*/
-    .card-section {
-        flex-direction: column; 
-        align-items: center; 
-    }
-    .card {
-        width: 40vw; 
-    }
-    .card.selected {
-        margin-top:0;
-        z-index: 0;
-        position: static;
-    }
-    .card h3{
-        font-size: 1.1rem;
-        font-weight: 700;
-    }
-    .card p{
-        font-size: 1rem;;
-        padding-top:5px;
-    }
-    .splash-content {
-        width: 90vw;
-    }
-    .left-text, .right-text {
-        width:30vw;
-        font-size: 1rem;
-    }
-    .goalsSection {
-        max-width: 90vw;
-        flex-direction: column;
-        align-items: center;
-    }
-    .goalsIntro {
-        width:60vw;
-        padding:0;
-        border-right:0;
-        border-bottom: 1.5px solid #A4B494;
-    }
-    .goalsIntro h3 {
-        font-size: 1.6rem;
-    }
-    .goalsIntro p {
-        font-size: 1rem; 
-    }
-    .goalItem h3 {
-        font-size: 1.3rem;
-        margin: 5px 0;
-    }
-    .goalItem p {
-        font-size: 1rem;
-        width:50vw;
-    }
-    .goalsGrid{
-        justify-content: center;
-        align-items: center;
-    }
-    .firstItems, .secondItems{
-        flex-direction: column;
-        align-items: center;
-    }
-    .text1 p{
-        font-size: 1rem;
-        font-weight:600;
-        width: 75vw;
-    }
-    .text p{
-        font-size: 1rem;
-        width: 60vw; 
-    }
-    .highlight, .video, .help,.mission, h2 {
-        font-size: 1.2rem;
-    }
-    .image-container{
-        flex-direction: column;
-        margin: 1rem auto;
-    }
-    .video-container{
-        width:70vw; 
-    }
-    .image{
-        width: 65vw; 
-        height: auto; /
-    }
-    .squareSection {
-        flex-direction: column;
-        max-width: 40vw;
-    }
-    .square{
-        padding: 30px;
-    }
-    .square h3{
-        font-size: 1rem;
-    }
-    .grid{
-        gap:0px;
-    }
-
-    /*ABOUT US PAGE*/
-    .flexbox {
-        flex-direction: column; 
-        align-items: center; 
-        width: 90vw; 
-    }
-    .flexbox.reverse {
-        flex-direction: column; 
-    }
-    .flexbox img {
-        width: 80vw; 
-        height: auto;
-    }
-    .flexbox.reverse img {
-        width: 80vw; 
-        height: auto; 
-    }
-    .paragraph {
-        width: 80vw; 
-    }
-    .paragraph h2 {
-        font-size: 1.4rem; 
-    }
-    .paragraph h3 {
-        font-size: 1.2rem; 
-        text-align: center;;
-    }
-    .paragraph p {
-        font-size: 1rem; 
-    }
-    .photo {
-        width: 80vw; 
-    }
-    .power{
-        width:85vw;
-        height:35vw;
-    }
-    .mission p{
-        width: 80vw;
-    }
-    .beginning h1 {
-        font-size: 1.6rem;
-        text-align: center;
-    }
-    .beginning p {
-        width: 70vw;
-        font-size:1.1rem;
-    }
-    .timeline h1{
-        font-size: 1.6rem;
-    }
- }
 
 /*Viacheslav*/
 .take_action_body{
@@ -1015,6 +836,9 @@ footer{
 
 .theme-image img {
     border-radius: 20px;
+    width: 480px;
+    height: 340px;
+    object-fit: cover;
 }
 
 .theme-name {
@@ -1216,3 +1040,237 @@ footer{
     border-radius: 10px;
     margin-bottom: 35px;
 }
+
+/* Media query */
+/* Home page */
+@media (max-width: 1345px) {
+    /* theme section */
+    .theme-section .theme-text {
+        margin-bottom: 30px;
+    }
+}
+
+@media (max-width: 1154px) {
+    /* theme section */
+    .theme-text-section {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+    .theme-content {
+        display: block;
+    }
+    .theme-section .theme-text {
+        margin-bottom: 35px;
+        margin-right: 20px;
+        margin: 35px 20px 35px 0;
+    }
+    .theme-image img {
+        width: 100%;
+    }
+    .theme-image {
+        margin-right: 0;
+    }
+}
+
+@media (max-width: 801px) {
+    /* theme section */
+    .theme-section {
+        padding: 30px 57px;
+    }
+    .theme-name h2 {
+        font-size: 38px;
+    }
+    .theme-text {
+        font-size: 16px;
+    }
+}
+
+@media (max-width: 480px) {
+    /* theme section */
+    .theme-section {
+        padding: 30px 20px;
+    }
+    .theme-name h2 {
+        font-size: 34px;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    /*-- HEADER --*/
+    #Masthead nav{
+        flex-direction: column;
+        align-items: center;
+        justify-content: flex-start;
+        gap: 10px; 
+        padding: 20px;
+       
+    }
+    #Masthead ul{
+        flex-direction: column;
+        align-items: center;
+        align-items: flex-start; 
+        gap: 15px;
+        padding: 7px;
+        margin: 0;
+    }
+    .button{
+        display:block;
+    }
+    nav ul{
+        overflow:hidden;
+        max-height: 0;
+    }
+    nav ul.show{
+        max-height: 60rem;
+    }
+    /*-- PROJECTS PAGE --*/
+    .card-section {
+        flex-direction: column; 
+        align-items: center; 
+    }
+    .card {
+        width: 40vw; 
+    }
+    .card.selected {
+        margin-top:0;
+        z-index: 0;
+        position: static;
+    }
+    .card h3{
+        font-size: 1.1rem;
+        font-weight: 700;
+    }
+    .card p{
+        font-size: 1rem;;
+        padding-top:5px;
+    }
+    .splash-content {
+        width: 90vw;
+    }
+    .left-text, .right-text {
+        width:30vw;
+        font-size: 1rem;
+    }
+    .goalsSection {
+        max-width: 90vw;
+        flex-direction: column;
+        align-items: center;
+    }
+    .goalsIntro {
+        width:60vw;
+        padding:0;
+        border-right:0;
+        border-bottom: 1.5px solid #A4B494;
+    }
+    .goalsIntro h3 {
+        font-size: 1.6rem;
+    }
+    .goalsIntro p {
+        font-size: 1rem; 
+    }
+    .goalItem h3 {
+        font-size: 1.3rem;
+        margin: 5px 0;
+    }
+    .goalItem p {
+        font-size: 1rem;
+        width:50vw;
+    }
+    .goalsGrid{
+        justify-content: center;
+        align-items: center;
+    }
+    .firstItems, .secondItems{
+        flex-direction: column;
+        align-items: center;
+    }
+    .text1 p{
+        font-size: 1rem;
+        font-weight:600;
+        width: 75vw;
+    }
+    .text p{
+        font-size: 1rem;
+        width: 60vw; 
+    }
+    .highlight, .video, .help,.mission, h2 {
+        font-size: 1.2rem;
+    }
+    .image-container{
+        flex-direction: column;
+        margin: 1rem auto;
+    }
+    .video-container{
+        width:70vw; 
+    }
+    .image{
+        width: 65vw; 
+        height: auto; /
+    }
+    .squareSection {
+        flex-direction: column;
+        max-width: 40vw;
+    }
+    .square{
+        padding: 30px;
+    }
+    .square h3{
+        font-size: 1rem;
+    }
+    .grid{
+        gap:0px;
+    }
+
+    /*ABOUT US PAGE*/
+    .flexbox {
+        flex-direction: column; 
+        align-items: center; 
+        width: 90vw; 
+    }
+    .flexbox.reverse {
+        flex-direction: column; 
+    }
+    .flexbox img {
+        width: 80vw; 
+        height: auto;
+    }
+    .flexbox.reverse img {
+        width: 80vw; 
+        height: auto; 
+    }
+    .paragraph {
+        width: 80vw; 
+    }
+    .paragraph h2 {
+        font-size: 1.4rem; 
+    }
+    .paragraph h3 {
+        font-size: 1.2rem; 
+        text-align: center;;
+    }
+    .paragraph p {
+        font-size: 1rem; 
+    }
+    .photo {
+        width: 80vw; 
+    }
+    .power{
+        width:85vw;
+        height:35vw;
+    }
+    .mission p{
+        width: 80vw;
+    }
+    .beginning h1 {
+        font-size: 1.6rem;
+        text-align: center;
+    }
+    .beginning p {
+        width: 70vw;
+        font-size:1.1rem;
+    }
+    .timeline h1{
+        font-size: 1.6rem;
+    }
+ }
