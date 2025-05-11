@@ -1480,6 +1480,15 @@ footer {
 }
 
 @media (max-width: 1154px) {
+    /* hero section */
+    .hero h1 {
+    font-size: 64px;
+    line-height: 83.2px;
+    }
+    .hero-content {
+    padding-right: 30px;
+    }
+
     /* theme section */
     .theme-text-section {
         display: flex;
@@ -1502,7 +1511,34 @@ footer {
     }
 }
 
+@media (max-width: 901px) {
+    /* hero section */
+    .hero header {
+        padding: 20px 30px;
+    }
+    .hero header .header-icons {
+        width: 120px;
+        padding: 0;
+    }
+    .hero header .logo {
+        width: 140px;
+        font-size: 28px;
+    }
+    .hero header nav ul li a {
+        font-size: 15px;
+    }
+    .hero-content {
+    padding-right: 20px;
+    }
+    .hero .action-btn {
+        font-size: 22px;
+    }
+}
+
 @media (max-width: 801px) {
+    /* hero section */
+    
+
     /* theme section */
     .theme-section {
         padding: 30px 57px;
@@ -1525,7 +1561,7 @@ footer {
     }
 }
 
-@media screen and (max-width: 768px) {
+@media (max-width: 801px) {
     /*-- HEADER --*/
     #Masthead nav{
         flex-direction: column;
