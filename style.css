@@ -1900,7 +1900,7 @@ footer {
 }
 
 /* Tablets */
-@media (min-width: 769px) and (max-width: 1460px) {
+@media (min-width: 769px) and (max-width: 1400px) {
 
     .take_action_body img {
         max-width: 100%;
