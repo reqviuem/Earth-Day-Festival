@@ -1,9 +1,9 @@
 
-// let button = document.querySelector(".button");
-// let menu = document.querySelector("nav ul");
-// button.addEventListener("click", function () {
-//     menu.classList.toggle("show");
-// })
+let button = document.querySelector(".button");
+let menu = document.querySelector("nav ul");
+button.addEventListener("click", function () {
+    menu.classList.toggle("show");
+})
 
 let comment_input = document.getElementById('comment');
 let name_input = document.getElementById('name');
