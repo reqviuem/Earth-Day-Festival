@@ -48,7 +48,11 @@
     src: url(fonts/Manrope/Manrope-ExtraBold.ttf);
 }
 
-/* Manrope */
+@font-face {
+    font-family: Manrope-SemiBold;
+    src: url(fonts/Manrope/Manrope-SemiBold.ttf)
+}
+
 @font-face {
     font-family: Manrope-ExtraLight;
     src: url(fonts/Manrope/Manrope-ExtraLight.ttf);
@@ -59,46 +63,67 @@ body {
     margin: 0;
     line-height: 1.5;
     font-family: SoleSans-Regular;
+    overflow-x: hidden;
 }
 
 /*== PROJECTS PAGE ==*/
 /*-- HEADER --*/
-#Masthead nav {
+#Masthead {
     display: flex;
-    justify-content: space-evenly;
+    justify-content: space-between;
     align-items: center;
-    padding: 10px 30px;
-    gap: 270px;
+    padding: 20px 40px;
 }
 
-.logo {
-    font-size: 1.8rem;
-    margin: 0;
-    font-family: Verdigris;
-}
-
-#Masthead ul {
-    display: flex;
-    gap: 20px;
-    list-style-type: none;
-}
-
-#Masthead a {
+#Masthead .logo {
+    font-family: Verdigris, Helvetica, sans-serif;
+    font-size: 32px;
+    color: #0C1618;
     text-decoration: none;
-    color: black;
-    font-family: GeneralSans-Medium;
-    font-size: 0.9rem;
+    width: 150px;
 }
 
-.nav-images {
-    display: flex;
-    gap: 5px;
-    margin: 0;
-}
-
-.button {
+#Masthead .mobile-menu {
     display: none;
-    margin: 0 auto;
+}
+
+#Masthead nav ul {
+    display: flex;
+    list-style: none;
+}
+
+#Masthead nav ul.show {
+    display: flex;
+    max-height: 500px;
+}
+
+#Masthead nav ul li {
+    margin-left: 10px;
+    margin-right: 10px;
+}
+
+#Masthead nav ul li a {
+    font-family: SoleSans-Regular, Helvetica, sans-serif;
+    text-decoration: none;
+    color: #0C1618;
+    font-size: 16px;
+}
+
+#Masthead .header-icons {
+    display: flex;
+    align-items: center;
+    justify-content: right;
+    padding-right: 20px;
+    width: 150px;
+}
+
+#Masthead .header-icons img {
+    margin-left: 10px;
+    color: #0C1618;
+}
+
+.burger-button {
+    display: none;
     cursor: pointer;
 }
 
@@ -1269,14 +1294,14 @@ footer {
 
 /* form error messages */
 .error-message {
-  color: red;
-  font-size: 0.85rem;
-  margin-top: 4px;
-  display: block;
+    color: red;
+    font-size: 0.85rem;
+    margin-top: 4px;
+    display: block;
 }
 
 .contact_info
- {
+{
     min-width: 250px;
     display: flex;
     flex-direction: row;
@@ -1323,13 +1348,17 @@ button:hover {
 
 
 /* Anton */
+/* Home page */
 .hero-body {
     background-color: #F3ECD9;
 }
 
 /* Hero section*/
 /* header */
-.hero header {
+.hero-body #Masthead {
+    display: none;
+}
+.hero .hero-header {
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -1341,7 +1370,7 @@ button:hover {
     z-index: 10;
 }
 
-.hero header .logo {
+.hero .hero-header .logo {
     font-family: Verdigris, Helvetica, sans-serif;
     font-size: 32px;
     color: #0C1618;
@@ -1349,24 +1378,24 @@ button:hover {
     width: 150px;
 }
 
-.hero header nav ul {
+.hero .hero-header nav ul {
     display: flex;
     list-style: none;
 }
 
-.hero header nav ul li {
+.hero .hero-header nav ul li {
     margin-left: 10px;
     margin-right: 10px;
 }
 
-.hero header nav ul li a {
+.hero .hero-header nav ul li a {
     font-family: SoleSans-Regular, Helvetica, sans-serif;
     text-decoration: none;
     color: #0C1618;
     font-size: 16px;
 }
 
-.hero header .header-icons {
+.hero .hero-header .header-icons {
     display: flex;
     align-items: center;
     justify-content: right;
@@ -1374,7 +1403,7 @@ button:hover {
     width: 150px;
 }
 
-.hero header .header-icons img {
+.hero .hero-header .header-icons img {
     margin-left: 10px;
     color: #0C1618;
 }
@@ -1557,7 +1586,7 @@ button:hover {
     gap: 24px;
 }
 
-.gallery-pannel {
+.gallery .gallery-pannel {
     flex: 1;
     border-radius: 15px;
     overflow: hidden;
@@ -1565,14 +1594,28 @@ button:hover {
     transition: flex 0.5s ease-in-out;
 }
 
-.gallery-pannel:hover {
+.gallery .gallery-pannel:hover {
     flex: 2.5;
 }
 
-.gallery-pannel img {
+.gallery .gallery-pannel img {
     height: 100%;
     width: 100%;
     object-fit: cover;
+}
+
+.mobile-gallery {
+    display: none;
+}
+
+.slider-btn {
+    background: none;
+    color: #F8F9FA;
+    border: none;
+    font-size: 2rem;
+    width: 2.5rem; height: 2.5rem;
+    cursor: pointer;
+    z-index: 10;
 }
 
 /* News section */
@@ -1665,6 +1708,166 @@ button:hover {
     margin-bottom: 35px;
 }
 
+/* News page */
+.news-body {
+    background-color: #F8F9FA;
+    max-width: 1440px;
+}
+
+.news-body main {
+    padding: 20px 150px 35px 150px;
+    color: #0C1618;
+}
+
+.news-page-title {
+    font-family: Manrope-Bold, Helvetica, sans-serif;
+    font-size: 58px;
+    margin-bottom: 35px;
+    margin-top: 0;
+    color: #0C1618;
+    letter-spacing: 1px;
+    text-align: center;
+}
+
+.news-blog-layout {
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr;
+    gap: 40px;
+    margin-bottom: 30px;
+}
+
+.news-column {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.news-feature {
+    display: flex;
+    flex-direction: column;
+}
+
+.news-item {
+    max-width: 230px;;
+}
+
+.news-item img {
+    border-radius: 10px;
+    height: 160px;
+    width: 230px;
+    object-fit: cover;
+}
+
+.news-item-title {
+    font-family: Manrope-Regular, Helvetica, sans-serif;
+    font-size: 20px;
+    margin-bottom: 5px;
+    margin-top: 10px;
+}
+
+.news-item-excerpt {
+    font-size: 14px;
+    margin: 10px 0;
+}
+
+.news-item-meta {
+    font-size: 12px;
+    color: #0c16187b;
+    margin: 5px 0;
+}
+
+.featured-article {
+    margin-bottom: 30px;
+    display: flex;
+    gap: 20px;
+}
+
+.news-feature img {
+    border-radius: 20px;
+    height: 400px;
+    width: 600px;
+    object-fit: cover;
+}
+
+.featured-article-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.featured-article-title {
+    font-family: Manrope-Regular, Helvetica, sans-serif;
+    font-size: 32px;
+    text-align: left;
+    margin: 30px 0 0 0;
+    width: 300px;
+}
+
+.feature-news-meta {
+    font-size: 13px;
+    color: #0c16187b;
+    margin-top: 0;
+}
+
+/* Renewable Energy and End Plastics Grid */
+.renewable-title {
+    font-family: Manrope-Regular, Helvetica, sans-serif;
+    font-size: 42px;
+    text-align: left;
+}
+
+.small-news-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.grid-item {
+    display: flex;
+    flex-direction: column;
+}
+
+.grid-item img {
+    border-radius: 10px;
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    margin-bottom: 10px;
+}
+
+.grid-item-title {
+    font-family: Manrope-SemiBold, Helvetica, sans-serif;
+    font-size: 20px;
+    margin-bottom: 5px;
+    margin-top: 10px;
+}
+
+.grid-item-excerpt {
+    font-size: 14px;
+    margin: 10px 0;
+}
+
+.grid-item-meta {
+    font-size: 12px;
+    color: #0c16187b;
+    margin: 5px 0;
+}
+
+.plastic-featured-image {
+    border-radius: 20px;
+}
+
+.plastic-content {
+    padding-left: 20px;
+}
+
+.plastic-title {
+    margin: 0;
+}
+
+
+
 /* Media query */
 /* Home page */
 @media (max-width: 1345px) {
@@ -1676,6 +1879,14 @@ button:hover {
 }
 
 @media (max-width: 1154px) {
+    /* hero section */
+    .hero h1 {
+        font-size: 64px;
+        line-height: 83.2px;
+    }
+    .hero-content {
+        padding-right: 30px;
+    }
 
     /* theme section */
     .theme-text-section {
@@ -1701,9 +1912,86 @@ button:hover {
     .theme-image {
         margin-right: 0;
     }
+
+    /* collective action section */
+    .collective-action-name h2 {
+        font-size: 46px;
+    }
+    section .collective-action-join-us {
+        padding: 35px 150px;
+    }
+    .collective-action-join-us p {
+        font-size: 22px;
+    }
+    .collective-action-join-us a {
+        font-size: 22px;
+    }
+
+    /* news section */
+    .news-section {
+        padding: 35px 90px;
+    }
+}
+
+@media (max-width: 901px) {
+    /* hero section */
+    #Masthead, .hero .hero-header {
+        padding: 20px 30px;
+    }
+    #Masthead .header-icons, .hero .hero-header .header-icons {
+        width: 120px;
+        padding: 0;
+    }
+    #Masthead .logo, .hero .hero-header .logo {
+        width: 140px;
+        font-size: 28px;
+    }
+    #Masthead nav ul li a, .hero .hero-header nav ul li a {
+        font-size: 15px;
+    }
+    .hero-content {
+        padding-right: 20px;
+    }
+    .hero .action-btn {
+        font-size: 22px;
+    }
+    /* collective action section */
+    .collective-action {
+        padding: 35px 80px;
+    }
+    section .collective-action-join-us {
+        padding: 35px 80px;
+    }
+
+    /* news section */
+    .news-section {
+        padding: 35px 75px;
+    }
 }
 
 @media (max-width: 801px) {
+    /* hero section */
+    .hero-body #Masthead {
+        display: flex;
+    }
+    .hero .hero-header {
+        display: none;
+    }
+    .hero {
+        max-height: calc(100vh - 82px);
+        padding-right: 35px;
+    }
+    .hero-content {
+        padding-right: 0;
+    }
+    .hero .action-btn {
+        font-size: 20px;
+        margin-bottom: 40px;
+    }
+    .hero h1 {
+        font-size: 52px;
+        line-height: 67.6px;
+    }
 
     /* theme section */
     .theme-section {
@@ -1717,9 +2005,91 @@ button:hover {
     .theme-text {
         font-size: 16px;
     }
+
+    /* collective action section */
+    .collective-action {
+        padding: 35px 57px;
+    }
+    .collective-action-name {
+        min-width: 195px;
+    }
+    .collective-action-name h2 {
+        font-size: 42px;
+    }
+    section .collective-action-join-us {
+        padding: 35px 57px;
+    }
+    .collective-action .gallery {
+        display: none;
+    }
+    .collective-action .mobile-gallery {
+        display: flex;
+        position: relative;
+        overflow: hidden;
+        align-items: center;
+        height: 310px;
+        margin: 35px auto;
+    }
+    .mobile-gallery .gallery-pannel img {
+        width: 500px;
+        height: 290px;
+        border-radius: 20px;
+        margin-left: 90px;
+        object-fit: cover;
+    }
+    .collective-action .mobile-gallery .track {
+        display: flex;
+        width: calc(4 * 400px);
+        transition: transform .4s ease;
+    }
+    .collective-action .mobile-gallery .gallery-panel {
+        flex: 0 0 100%;
+        border-radius: 15px;
+        overflow: hidden;
+    }
+    .collective-action .mobile-gallery .gallery-panel img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+    .collective-action .mobile-gallery .slider-btn {
+        display: block;
+        position: absolute;
+        top: 50%; transform: translateY(-50%);
+    }
+    .collective-action .mobile-gallery .prev { left: 5px; }
+    .collective-action .mobile-gallery .next { right: 5px; }
+
+    /* news section */
+    .news-section {
+        padding: 35px 57px;
+    }
+    .news-section h2 {
+        font-size: 42px;
+    }
+    .news-grid {
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 25px
+    }
+    .news-card {
+        width: 80%;
+    }
 }
 
 @media (max-width: 480px) {
+    .hero {
+        padding-right: 20px;
+    }
+    .hero h1 {
+        font-size: 46px;
+        line-height:59.8px;
+    }
+    .hero .action-btn {
+        font-size: 18px;
+        margin-bottom: 40px;
+    }
 
     /* theme section */
     .theme-section {
@@ -1729,40 +2099,76 @@ button:hover {
     .theme-name h2 {
         font-size: 34px;
     }
+
+    /* collective action section */
+    .collective-action {
+        padding: 35px 20px;
+    }
+    section .collective-action-join-us {
+        padding: 35px 20px;
+    }
+    .collective-action-join-us p {
+        font-size: 20px;
+    }
+    .collective-action-join-us a {
+        font-size: 20px;
+    }
+    .mobile-gallery .gallery-pannel img {
+        width: 320px;
+        height: 290px;
+        border-radius: 20px;
+        margin-left: 55px;
+        object-fit: cover;
+    }
+
+    /* news section */
+    .news-section {
+        padding: 35px 20px;
+    }
+    .more-news {
+        font-size: 18px;
+    }
 }
 
-@media screen and (max-width: 768px) {
-
+@media (max-width: 801px) {
     /*-- HEADER --*/
-    #Masthead nav {
+    #Masthead {
+        align-items: baseline;
+    }
+    #Masthead .logo.split {
+        max-width: 70px;
+    }
+    #Masthead .desktop-menu {
+        display: none;
+    }
+    #Masthead .mobile-menu.show {
+        display: flex;
         flex-direction: column;
         align-items: center;
         justify-content: flex-start;
         gap: 10px;
         padding: 20px;
-
     }
-
-    #Masthead ul {
+    #Masthead .mobile-menu.show nav ul {
+        display: flex;
         flex-direction: column;
         align-items: center;
-        align-items: flex-start;
-        gap: 15px;
-        padding: 7px;
+        padding: 0;
         margin: 0;
+        gap: 15px;
     }
-
-    .button {
-        display: block;
+    #Masthead .mobile-menu.show nav ul li {
+        text-align: center;
     }
-
-    nav ul {
-        overflow: hidden;
-        max-height: 0;
+    #Masthead .header-icons {
+        justify-content: center;
+        padding-right: 0;
     }
-
-    nav ul.show {
-        max-height: 60rem;
+    #Masthead .header-icons img {
+        margin: 15px 0 8px 8px;
+    }
+    .burger-button {
+        display:block;
     }
 
     /*-- PROJECTS PAGE --*/
@@ -1770,128 +2176,97 @@ button:hover {
         flex-direction: column;
         align-items: center;
     }
-
     .card {
         width: 40vw;
     }
-
     .card.selected {
-        margin-top: 0;
+        margin-top:0;
         z-index: 0;
         position: static;
     }
-
-    .card h3 {
+    .card h3{
         font-size: 1.1rem;
         font-weight: 700;
     }
-
-    .card p {
-        font-size: 1rem;
-        ;
-        padding-top: 5px;
+    .card p{
+        font-size: 1rem;;
+        padding-top:5px;
     }
-
     .splash-content {
         width: 90vw;
     }
-
-    .left-text,
-    .right-text {
-        width: 30vw;
+    .left-text, .right-text {
+        width:30vw;
         font-size: 1rem;
     }
-
     .goalsSection {
         max-width: 90vw;
         flex-direction: column;
         align-items: center;
     }
-
     .goalsIntro {
-        width: 60vw;
-        padding: 0;
-        border-right: 0;
+        width:60vw;
+        padding:0;
+        border-right:0;
         border-bottom: 1.5px solid #A4B494;
     }
-
     .goalsIntro h3 {
         font-size: 1.6rem;
     }
-
     .goalsIntro p {
         font-size: 1rem;
     }
-
     .goalItem h3 {
         font-size: 1.3rem;
         margin: 5px 0;
     }
-
     .goalItem p {
         font-size: 1rem;
-        width: 50vw;
+        width:50vw;
     }
-
-    .goalsGrid {
+    .goalsGrid{
         justify-content: center;
         align-items: center;
     }
-
-    .firstItems,
-    .secondItems {
+    .firstItems, .secondItems{
         flex-direction: column;
         align-items: center;
     }
-
-    .text1 p {
+    .text1 p{
         font-size: 1rem;
-        font-weight: 600;
+        font-weight:600;
         width: 75vw;
     }
-
-    .text p {
+    .text p{
         font-size: 1rem;
         width: 60vw;
     }
-
-    .highlight,
-    .video,
-    .help,
-    .mission,
-    h2 {
+    .highlight, .video, .help,.mission, h2 {
         font-size: 1.2rem;
     }
-
-    .image-container {
+    .image-container{
         flex-direction: column;
         margin: 1rem auto;
     }
-
-    .video-container {
-        width: 70vw;
+    .video-container{
+        width:70vw;
     }
-
-    .image {
+    .image{
         width: 65vw;
-        height: auto;/
+        height: auto; /
     }
-
     .squareSection {
         flex-direction: column;
         max-width: 40vw;
     }
-
-    .square {
+    .square{
         padding: 30px;
     }
-
-    .square h3 {
+    .square h3{
         font-size: 1rem;
     }
-
-    .grid {
-        gap: 0px;
+    .grid{
+        gap:0px;
     }
 
     /*ABOUT US PAGE*/
@@ -1900,63 +2275,49 @@ button:hover {
         align-items: center;
         width: 90vw;
     }
-
     .flexbox.reverse {
         flex-direction: column;
     }
-
     .flexbox img {
         width: 80vw;
         height: auto;
     }
-
     .flexbox.reverse img {
         width: 80vw;
         height: auto;
     }
-
     .paragraph {
         width: 80vw;
     }
-
     .paragraph h2 {
         font-size: 1.4rem;
     }
-
     .paragraph h3 {
         font-size: 1.2rem;
-        text-align: center;
-        ;
+        text-align: center;;
     }
-
     .paragraph p {
         font-size: 1rem;
     }
-
     .photo {
         width: 80vw;
     }
-
-    .power {
-        width: 85vw;
-        height: 35vw;
+    .power{
+        width:85vw;
+        height:35vw;
     }
-
-    .mission p {
+    .mission p{
         width: 80vw;
     }
-
     .beginning h1 {
         font-size: 1.6rem;
         text-align: center;
     }
-
     .beginning p {
         width: 70vw;
-        font-size: 1.1rem;
+        font-size:1.1rem;
     }
-
-    .timeline h1 {
+    .timeline h1{
         font-size: 1.6rem;
     }
 
@@ -2054,6 +2415,10 @@ button:hover {
     }
 
     /* Our Work page */
+    /* .our_work_body img {
+        height: auto;
+        width: 100%;
+    } */
 
     .our_work_body .goals_intro h1 {
         white-space: nowrap;
@@ -2068,7 +2433,6 @@ button:hover {
     .our_work_body .feature_goals_image_container {
         flex-direction: column-reverse;
     }
-
     .our_work_body .feature_goals_image_container img {
         height: auto;
         width: 100%;
@@ -2126,7 +2490,7 @@ button:hover {
         margin-top: 3rem;
     }
 
-    #image-carousel {
+    #image-carousel{
         margin-top: 2.5rem;
     }
 
@@ -2151,39 +2515,10 @@ button:hover {
         justify-items: center;
         padding: 3rem;
     }
-
-    /* Contact Us page */
-    .contact_us_body .contact_us_container {
-        flex-direction: column;
-        padding: 2rem;
-
-    }
-
-    .contact_us_body .contact_info_container {
-        flex-direction: column;
-        gap: 0;
-    }
-
-    .contact_us_body .helpfull_info {
-        text-align: center;
-    }
-
-    .contact_us_body .helpfull_info h2 {
-        text-align: center;
-    }
-
-    .contact_us_body .social_media {
-        text-align: center;
-    }
-
-    .contact_us_body .social_media h2 {
-        text-align: center;
-    }
-
 }
 
 /* Tablets */
-@media (min-width: 769px) and (max-width: 1400px) {
+@media (min-width: 801px) and (max-width: 1400px) {
 
     /* Take action page */
     .take_action_body img {
