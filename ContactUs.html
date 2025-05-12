@@ -34,29 +34,65 @@
         </nav>
     </header>
 
-    <main>
-        <section>
+    <main class="contact_us_body">
+        <section class="contact_us">
             <h1>Contact us</h1>
-            <img src="">
+            <img src="icons/communicate.png">
         </section>
-        <section>
-            <h2>Hlpful information & Social Media</h2>
-            <ul>
-                <li><a href="#">Projects</a></li>
-                <li><a href="">Take Action</a></li>
-                <li><a href="#">Our Work</a></li>
-                <li><a href="#">News/Blog</a></li>
-                <li><a href="#">About Us</a></li>
-            </ul>
+        <div class="contact_us_container">
+            <div class="contact_info_container">
+                <section class="helpfull_info">
+                    <h2>Helpful information</h2>
+                    <p><strong>Address:</strong> 123 Wildlife Lane, Green Valley</p>
+                    <p><strong>Phone:</strong>+1 (202) 518 0044</p>
+                    <p><strong>Aditional Phone:</strong> +380 (95) 063 0305</p>
+                    <p><strong>Email:</strong>info@earthday.org</p>
+                </section>
+                <section class="social_media">
+                    <h2>Follow Us</h2>
+                    <div class="social-icons">
+                        <a href="https://www.facebook.com/EarthDay.Org/"><img src="icons/facebook.png"></a>
+                        <a href="https://www.instagram.com/earthdaynetwork/"><img src="icons/instagram.png"></a>
+                        <a href="https://x.com/earthday"><img src="icons/x.png"></a>
+                    </div>
+                </section>
+            </div>
 
-            <ul>
-                <li><a href="#">Projects</a></li>
-                <li><a href="">Take Action</a></li>
-                <li><a href="#">Our Work</a></li>
-                <li><a href="#">News/Blog</a></li>
-                <li><a href="#">About Us</a></li>
-            </ul>
-        </section>
+            <section class="form_section">
+                <form id="comment-form">
+                    <h2>Leave a Comment</h2>
+
+                    <div class="form_container">
+                        <div class="contact_info">
+                            <div class="username_block">
+                                <label for="name">Username:</label>
+                                <input type="text" id="name" name="name" />
+                                <span id="name-error" class="error-message"></span>
+                            </div>
+
+
+                            <div class="email_block">
+                                <label for="email">Email:</label>
+                                <input type="email" id="email" name="email" />
+                                <span id="email-error" class="error-message"></span>
+                            </div>
+
+                        </div>
+
+                        <div class="comment_block">
+                            <div class="comment_container">
+                                <label for="comment">Comment:</label>
+                                <input type="text" id="comment" name="comment" placeholder="Write a comment..." />
+                                <button class="publish_button" type="button">Publish</button>
+                            </div>
+                            <span id="comment-error" class="error-message"></span>
+                            <p class="hide_comment"></p>
+                        </div>
+
+                    </div>
+                </form>
+            </section>
+        </div>
     </main>
 
     <footer>
@@ -110,7 +146,7 @@
         </div>
     </footer>
 
-    <script src="java.js"></script>
+    <script src="script.js"></script>
 </body>
 
 </html>
