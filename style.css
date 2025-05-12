@@ -1661,6 +1661,18 @@ footer {
     margin: 5px 0;
 }
 
+.plastic-featured-image {
+    border-radius: 20px;
+}
+
+.plastic-content {
+    padding-left: 20px;
+}
+
+.plastic-title {
+    margin: 0;
+}
+
 
 /* Media query */
 /* Home page */
