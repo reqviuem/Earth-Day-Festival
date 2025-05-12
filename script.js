@@ -1,9 +1,9 @@
-<<<<<<< HEAD
-let button = document.querySelector(".button");
-let menu = document.querySelector("nav ul");
-button.addEventListener("click", function () {
-    menu.classList.toggle("show");
-})
+
+// let button = document.querySelector(".button");
+// let menu = document.querySelector("nav ul");
+// button.addEventListener("click", function () {
+//     menu.classList.toggle("show");
+// })
 
 let comment_input = document.getElementById('comment');
 let name_input = document.getElementById('name');
@@ -50,7 +50,7 @@ function validateEmail(email) {
 function validateComment(comment) {
     return /\S+/.test(comment);
 }
-=======
+
 document.addEventListener('DOMContentLoaded', () => {
     
     const burger = document.querySelector('.burger-button');
@@ -98,4 +98,4 @@ document.addEventListener('DOMContentLoaded', () => {
     
     update();
 });
->>>>>>> b7f4996139a316e316edb78a58e0f6de73e3357a
+
