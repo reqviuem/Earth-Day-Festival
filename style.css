@@ -48,7 +48,11 @@
     src: url(fonts/Manrope/Manrope-ExtraBold.ttf);
 }
 
-/* Manrope */
+@font-face {
+    font-family: Manrope-SemiBold;
+    src: url(fonts/Manrope/Manrope-SemiBold.ttf)
+}
+
 @font-face {
     font-family: Manrope-ExtraLight;
     src: url(fonts/Manrope/Manrope-ExtraLight.ttf);
@@ -1602,13 +1606,59 @@ footer {
     font-family: Manrope-Regular, Helvetica, sans-serif;
     font-size: 32px;
     text-align: left;
-    margin: 30px 0;
+    margin: 30px 0 0 0;
+    width: 300px;
 }
 
 .feature-news-meta {
-    font-size: 16px;
+    font-size: 13px;
     color: #0c16187b;
+    margin-top: 0;
+}
+
+/* Renewable Energy and End Plastics Grid */
+.renewable-title {
+    font-family: Manrope-Regular, Helvetica, sans-serif;
+    font-size: 42px;
+    text-align: left;
+}
+
+.small-news-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.grid-item {
+    display: flex;
+    flex-direction: column;
+}
+
+.grid-item img {
+    border-radius: 10px;
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    margin-bottom: 10px;
+}
+
+.grid-item-title {
+    font-family: Manrope-SemiBold, Helvetica, sans-serif;
+    font-size: 20px;
+    margin-bottom: 5px;
     margin-top: 10px;
+}
+
+.grid-item-excerpt {
+    font-size: 14px;
+    margin: 10px 0;
+}
+
+.grid-item-meta {
+    font-size: 12px;
+    color: #0c16187b;
+    margin: 5px 0;
 }
 
 
