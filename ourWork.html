@@ -11,24 +11,40 @@
 <body class="our_work_body">
 
     <header id="Masthead">
-        <nav>
-            <div class="logo">Earth Day</div>
+        <a href="home.html" class="logo">Earth Day</a>
 
-            <img class="button" src="images/menu.png" width="25px" alt="Button">
+            <!-- Nav for mobile -->
+            <div class="mobile-menu">
+                <nav>
+                    <ul>
+                        <li><a href="eventsPage.html">Projects</a></li>
+                        <li><a href="takeAction.html">Take Action</a></li>
+                        <li><a href="ourWork.html">Our Work</a></li>
+                        <li><a href="news.html">News/Blog</a></li>
+                        <li><a href="aboutUs.html">About Us</a></li>
+                    </ul>
+                </nav>
+                <div class="header-icons">
+                    <img src="images/person.png" width="20px" class="profile" alt="Profile icon">
+                    <img src="images/search.png" width="20px" class="search" alt="Search icon">
+                </div>
+            </div>
 
-            <ul>
-                <li><a href="#">Projects</a></li>
-                <li><a href="takeAction.html">Take Action</a></li>
-                <li><a href="#">Our Work</a></li>
-                <li><a href="#">News/Blog</a></li>
-                <li><a href="#">About Us</a></li>
-            </ul>
-
-            <div class="nav-images">
+            <!-- Nav for desktop -->
+            <nav class="desktop-menu">
+                <ul>
+                    <li><a href="eventsPage.html">Projects</a></li>
+                    <li><a href="takeAction.html">Take Action</a></li>
+                    <li><a href="ourWork.html">Our Work</a></li>
+                    <li><a href="news.html">News/Blog</a></li>
+                    <li><a href="aboutUs.html">About Us</a></li>
+                </ul>
+            </nav>
+            <div class="header-icons desktop-menu">
                 <img src="images/person.png" width="20px" class="profile" alt="Profile icon">
                 <img src="images/search.png" width="20px" class="search" alt="Search icon">
             </div>
-        </nav>
+            <img class="burger-button" src="images/menu.png" width="25" alt="Menu">
     </header>
 
     <main>
