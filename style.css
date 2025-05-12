@@ -1175,7 +1175,6 @@ footer {
     text-align: center;
     justify-content: center;
     gap: 1rem;
-    margin-top: 3rem;
 }
 
 .contact_us h1 {
@@ -1239,7 +1238,6 @@ footer {
 #comment-form {
     max-width: 1000px;
     margin: 0 auto;
-    font-family: 'Arial', sans-serif;
 }
 
 #comment-form h2 {
@@ -2462,10 +2460,6 @@ button:hover {
     }
 
     /* Our Work page */
-    /* .our_work_body img {
-        height: auto;
-        width: 100%;
-    } */
 
     .our_work_body .goals_intro h1 {
         white-space: nowrap;
@@ -2562,6 +2556,35 @@ button:hover {
         justify-items: center;
         padding: 3rem;
     }
+
+    /* Contact Us page */
+    .contact_us_body .contact_us_container {
+        flex-direction: column;
+        padding: 2rem;
+
+    }
+
+    .contact_us_body .contact_info_container {
+        flex-direction: column;
+        gap: 0;
+    }
+
+    .contact_us_body .helpfull_info {
+        text-align: center;
+    }
+
+    .contact_us_body .helpfull_info h2 {
+        text-align: center;
+    }
+
+    .contact_us_body .social_media {
+        text-align: center;
+    }
+
+    .contact_us_body .social_media h2 {
+        text-align: center;
+    }
+
 }
 
 /* Tablets */
