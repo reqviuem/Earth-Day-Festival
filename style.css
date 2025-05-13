@@ -1879,7 +1879,49 @@ button:hover {
     margin: 0;
 }
 
+/* About Devs page */
+.devs-body {
+    background-color: #F8F9FA;
+}
 
+.about-devs-content {
+    padding: 35px 250px;
+}
+
+.dev-section{
+    display: flex;
+    align-items: stretch;
+    padding-bottom: 35px;
+}
+
+.dev-info {
+    margin-left: 35px;
+}
+
+.dev-id-name {
+    margin-bottom: 20px;
+    font-size: 28px;
+}
+
+.dev-article {
+    font-family: SoleSans-Regular, Helvetica, sans-serif;
+    font-size: 16px;
+}
+
+.dev-article span {
+    font-family: SoleSans-Medium, Helvetica, sans-serif;
+}
+
+.dev-image {
+    width: 300px;
+}
+
+.dev-image img {
+    border-radius: 15px;
+    width: 220px;
+    height: 100%;
+    object-fit: cover;
+}
 
 /* Media query */
 @media (max-width: 1345px) {
