@@ -1712,7 +1712,6 @@ button:hover {
 /* News page */
 .news-body {
     background-color: #F8F9FA;
-    max-width: 1440px;
 }
 
 .news-body main {
