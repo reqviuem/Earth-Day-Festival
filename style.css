@@ -1891,7 +1891,7 @@ button:hover {
 .dev-section{
     display: flex;
     align-items: stretch;
-    padding-bottom: 35px;
+    padding: 25px 0;
 }
 
 .dev-info {
@@ -1999,6 +1999,11 @@ button:hover {
     .news-section {
         padding: 35px 90px;
     }
+
+    /* About Devs Page */
+    .about-devs-content {
+        padding: 35px 100px;
+    }
 }
 
 @media (max-width: 901px) {
@@ -2039,6 +2044,11 @@ button:hover {
     /*  News page */
     .news-body main {
         padding: 20px 57px 35px 57px;
+    }
+
+    /* About Devs Page */
+    .about-devs-content {
+        padding: 35px 35px;
     }
 }
 
@@ -2166,9 +2176,14 @@ button:hover {
     .plastic-content {
         padding: 0;
     }
+
+    /* About Devs Page */
+    .about-devs-content {
+        padding: 35px 20px;
+    }
 }
 
-@media (max-width: 480px) {
+@media (max-width: 501px) {
     .hero {
         padding-right: 20px;
     }
@@ -2217,6 +2232,21 @@ button:hover {
     }
     .more-news {
         font-size: 18px;
+    }
+
+    .dev-section {
+        flex-direction: column;
+        align-items: flex-start; 
+    }  
+    .dev-image {
+        width: 100%;
+        margin-bottom: 20px;
+    }
+    .dev-image img {
+        height: 290px;  
+    }
+    .dev-info {
+        margin-left: 0;
     }
 }
 
